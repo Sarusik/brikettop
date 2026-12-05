@@ -122,3 +122,22 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.1rem); }
 @media (min-width: 62rem) {
   #brikety .photos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+.contact-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); align-items: start; gap: clamp(1.6rem, 5vw, 4.5rem); }
+.contact-copy p { margin-bottom: 1.2rem; }
+.inquiry { padding: clamp(1rem, 3vw, 1.7rem); color: var(--ink); background: var(--surface); border-radius: .55rem; }
+.inquiry h3 { font: normal 1.8rem Georgia, serif; margin-bottom: 1rem; }
+.inquiry-fields { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .75rem; }
+.inquiry label { display: grid; gap: .3rem; margin-bottom: .8rem; font-size: .92rem; font-weight: 650; }
+.inquiry input:not([hidden]), .inquiry textarea { width: 100%; padding: .62rem .7rem; border: 1px solid #879382; border-radius: .3rem; background: white; color: var(--ink); font: inherit; font-size: 1rem; font-weight: 400; }
+.inquiry textarea { resize: vertical; }
+.inquiry p { color: var(--muted); font-size: .88rem; }
+.inquiry .button { border: 0; cursor: pointer; margin-top: .75rem; font: inherit; font-weight: 750; }
+.inquiry .button:disabled { opacity: .7; cursor: wait; }
+.inquiry-status:empty { margin: 0; }
+.inquiry :focus-visible { outline-color: #aa642d; }
+@media (max-width: 47rem) {
+  .contact-inner { grid-template-columns: 1fr; }
+}
+@media (max-width: 27rem) {
+  .inquiry-fields { grid-template-columns: 1fr; gap: 0; }
+}
