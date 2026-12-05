@@ -4,16 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Fotografie briket, palivového dřeva a ukázky výroby BriketTop.">
-  <link rel="icon" href="../assets/znak.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/logo-brikettop.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styl.css">
   <script src="../galerie.js" defer></script>
+  <script src="../analytika.js" defer></script>
   <title>Fotogalerie | BriketTop</title>
 </head>
 <body>
   <a class="skip" href="#obsah">Přeskočit na obsah</a>
   <header class="header">
     <div class="wrap bar">
-      <a class="brand" href="../"><img src="../assets/znak.svg" width="36" height="36" alt="">Briket<span>Top</span></a>
+      <a class="brand" href="../"><img src="../assets/logo-brikettop.svg" width="60" height="60" alt="">Briket<span>Top</span></a>
       <nav aria-label="Hlavní navigace">
         <a href="../#nabidka">Nabídka</a>
         <a href="./" aria-current="page">Galerie</a>
@@ -95,10 +96,19 @@
   </main>
   <footer class="footer">
     <div class="wrap bar">
-      <a class="brand" href="../"><img src="../assets/znak.svg" width="32" height="32" alt="">Briket<span>Top</span></a>
+      <a class="brand" href="../"><img src="../assets/logo-brikettop.svg" width="44" height="44" alt="">Briket<span>Top</span></a>
       <span>Plzeň-sever</span>
+      <button class="analytics-settings" type="button" hidden>Nastavení analytiky</button>
       <a class="footer-phone" href="tel:+420722263329">+420 722 263 329</a>
     </div>
   </footer>
+  <section class="analytics-banner" hidden aria-labelledby="analytics-title">
+    <h2 id="analytics-title">Analytika webu</h2>
+    <p>Microsoft Clarity nám pomáhá zjistit, jak se web používá. Analytiku zapneme jen s vaším souhlasem. Volbu můžete kdykoli změnit v patičce. <a href="https://privacy.microsoft.com/cs-cz/privacystatement">Soukromí u Microsoftu</a></p>
+    <div class="analytics-actions">
+      <button class="button button-outline" type="button" data-analytics="denied">Odmítnout</button>
+      <button class="button" type="button" data-analytics="granted">Povolit analytiku</button>
+    </div>
+  </section>
 </body>
 </html>
